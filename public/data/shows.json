@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23T16:58:20.044Z",
+  "lastUpdated": "2026-11-24T16:46:47.981Z",
   "totalShows": 67,
   "errors": 0,
   "venues": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-11-23T16:57:50.354Z",
+      "scrapedAt": "2026-11-24T16:46:27.180Z",
       "error": null
     },
     "boulton": {
@@ -742,7 +742,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/absolute-adele-jennifer-cella"
         }
       ],
-      "scrapedAt": "2026-11-23T16:57:52.334Z",
+      "scrapedAt": "2026-11-24T16:46:29.193Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -755,7 +755,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-11-23T16:57:59.717Z",
+      "scrapedAt": "2026-11-24T16:46:36.584Z",
       "error": null
     },
     "jonesbeach": {
@@ -925,7 +925,7 @@
           "sourceUrl": "https://premium.livenation.com/venue/northwell-health-at-jones-beach-theater"
         }
       ],
-      "scrapedAt": "2026-11-23T16:58:01.645Z",
+      "scrapedAt": "2026-11-24T16:46:38.973Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -938,7 +938,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-11-23T16:58:18.542Z",
+      "scrapedAt": "2026-11-24T16:46:46.479Z",
       "error": null
     }
   }

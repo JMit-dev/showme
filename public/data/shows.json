@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-24T16:46:47.981Z",
-  "totalShows": 67,
+  "lastUpdated": "2026-11-25T16:34:13.717Z",
+  "totalShows": 68,
   "errors": 0,
   "venues": {
     "89north": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-11-24T16:46:27.180Z",
+      "scrapedAt": "2026-11-25T16:33:51.964Z",
       "error": null
     },
     "boulton": {
@@ -740,9 +740,22 @@
           "ages": null,
           "description": null,
           "sourceUrl": "https://www.boultoncenter.org/calendar/absolute-adele-jennifer-cella"
+        },
+        {
+          "id": "boulton-2027-06-19-awaken-the-music-of-yes",
+          "title": "Awaken - the Music of YES",
+          "date": "2027-06-19",
+          "time": null,
+          "doors": null,
+          "ticketUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1795108489752-9IXF6K9CH6ET3JZG60FS/Untitled+design+%281%29.png",
+          "price": null,
+          "ages": null,
+          "description": null,
+          "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-11-24T16:46:29.193Z",
+      "scrapedAt": "2026-11-25T16:33:53.838Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -755,7 +768,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-11-24T16:46:36.584Z",
+      "scrapedAt": "2026-11-25T16:34:02.776Z",
       "error": null
     },
     "jonesbeach": {
@@ -925,7 +938,7 @@
           "sourceUrl": "https://premium.livenation.com/venue/northwell-health-at-jones-beach-theater"
         }
       ],
-      "scrapedAt": "2026-11-24T16:46:38.973Z",
+      "scrapedAt": "2026-11-25T16:34:04.907Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -938,7 +951,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-11-24T16:46:46.479Z",
+      "scrapedAt": "2026-11-25T16:34:12.215Z",
       "error": null
     }
   }

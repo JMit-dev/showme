@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-25T16:34:13.717Z",
-  "totalShows": 68,
-  "errors": 0,
+  "lastUpdated": "2026-11-26T16:06:24.062Z",
+  "totalShows": 55,
+  "errors": 1,
   "venues": {
     "89north": {
       "id": "89north",
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-11-25T16:33:51.964Z",
+      "scrapedAt": "2026-11-26T16:06:03.422Z",
       "error": null
     },
     "boulton": {
@@ -27,30 +27,17 @@
       ],
       "shows": [
         {
-          "id": "boulton-2026-11-25-events-performances",
+          "id": "boulton-2026-11-27-events-performances",
           "title": "Events & Performances",
-          "date": "2026-11-25",
+          "date": "2026-11-27",
           "time": null,
           "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/half-step-grateful-dead-tribute",
+          "ticketUrl": "https://www.boultoncenter.org/calendar/clapton-is-god-frey",
           "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/a340debf-54a0-4b0b-95fd-3361e1dcdd36/Top+Tier+Floors+-+Blog+Images.png",
           "price": null,
           "ages": null,
           "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/half-step-grateful-dead-tribute"
-        },
-        {
-          "id": "boulton-2026-11-25-half-step-grateful-dead-tribute",
-          "title": "Half Step: Grateful Dead Tribute",
-          "date": "2026-11-25",
-          "time": null,
-          "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/half-step-grateful-dead-tribute",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1783993019056-XWBRTXQU038RNU9UUM22/imgi_18_Half+Step_3600x2400.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/half-step-grateful-dead-tribute"
+          "sourceUrl": "https://www.boultoncenter.org/calendar/clapton-is-god-frey"
         },
         {
           "id": "boulton-2026-11-27-clapton-is-god-frey",
@@ -755,7 +742,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-11-25T16:33:53.838Z",
+      "scrapedAt": "2026-11-26T16:06:05.288Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -768,7 +755,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-11-25T16:34:02.776Z",
+      "scrapedAt": "2026-11-26T16:06:12.082Z",
       "error": null
     },
     "jonesbeach": {
@@ -780,166 +767,9 @@
         40.5895,
         -73.5095
       ],
-      "shows": [
-        {
-          "id": "jonesbeach-2027-01-03-magic-of-lights-gloey-light-up-necklace-this-is-not-an-event",
-          "title": "Magic Of Lights: Gloey Light-Up Necklace - This is NOT an Event Ticket",
-          "date": "2027-01-03",
-          "time": "5:00 PM",
-          "doors": null,
-          "ticketUrl": "https://www.ticketmaster.com/magic-of-lights-gloey-lightup-necklace-wantagh-new-york-01-03-2027/event/1D006547CDA276F9",
-          "imageUrl": "https://s1.ticketm.net/dam/a/bf2/1f3eb282-effb-40c1-bc91-7f09d2d09bf2_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.ticketmaster.com/magic-of-lights-gloey-lightup-necklace-wantagh-new-york-01-03-2027/event/1D006547CDA276F9"
-        },
-        {
-          "id": "jonesbeach-2027-01-03-magic-of-lights-gloey-adventure-pack-this-is-not-an-event-ti",
-          "title": "Magic Of Lights: Gloey Adventure Pack - This is NOT an Event Ticket",
-          "date": "2027-01-03",
-          "time": "5:00 PM",
-          "doors": null,
-          "ticketUrl": "https://www.ticketmaster.com/magic-of-lights-gloey-adventure-pack-wantagh-new-york-01-03-2027/event/1D006547CD9B76F6",
-          "imageUrl": "https://s1.ticketm.net/dam/a/b89/46d734cd-1230-42f0-a2fa-a2b14e0b4b89_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.ticketmaster.com/magic-of-lights-gloey-adventure-pack-wantagh-new-york-01-03-2027/event/1D006547CD9B76F6"
-        },
-        {
-          "id": "jonesbeach-2027-01-03-magic-of-lights-cozy-carry-bundle-this-is-not-an-event-ticke",
-          "title": "Magic Of Lights: Cozy Carry Bundle - This is NOT an Event Ticket",
-          "date": "2027-01-03",
-          "time": "5:00 PM",
-          "doors": null,
-          "ticketUrl": "https://www.ticketmaster.com/magic-of-lights-cozy-carry-bundle-wantagh-new-york-01-03-2027/event/1D006547CD8F76DE",
-          "imageUrl": "https://s1.ticketm.net/dam/a/7c4/69945df8-0b09-4aca-8504-7a9610dac7c4_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.ticketmaster.com/magic-of-lights-cozy-carry-bundle-wantagh-new-york-01-03-2027/event/1D006547CD8F76DE"
-        },
-        {
-          "id": "jonesbeach-2027-01-03-magic-of-lights-gloey-kids-18-oz-tumbler-this-is-not-an-even",
-          "title": "Magic Of Lights: Gloey Kids 18 oz Tumbler- This is NOT an Event Ticket",
-          "date": "2027-01-03",
-          "time": "5:00 PM",
-          "doors": null,
-          "ticketUrl": "https://www.ticketmaster.com/magic-of-lights-gloey-kids-18-wantagh-new-york-01-03-2027/event/1D006547CD9676E9",
-          "imageUrl": "https://s1.ticketm.net/dam/a/c09/ae7656f5-72f2-47b0-8256-e892f4532c09_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.ticketmaster.com/magic-of-lights-gloey-kids-18-wantagh-new-york-01-03-2027/event/1D006547CD9676E9"
-        },
-        {
-          "id": "jonesbeach-2027-01-03-magic-of-lights-gloey-light-up-snow-spinner-this-is-not-even",
-          "title": "Magic Of Lights: Gloey Light-Up Snow Spinner This is NOT Event Ticket",
-          "date": "2027-01-03",
-          "time": "5:00 PM",
-          "doors": null,
-          "ticketUrl": "https://www.ticketmaster.com/magic-of-lights-gloey-lightup-snow-wantagh-new-york-01-03-2027/event/1D006547CDB57712",
-          "imageUrl": "https://s1.ticketm.net/dam/a/376/7a5e40c1-a75d-4a1d-8447-cdb867d1c376_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.ticketmaster.com/magic-of-lights-gloey-lightup-snow-wantagh-new-york-01-03-2027/event/1D006547CDB57712"
-        },
-        {
-          "id": "jonesbeach-2027-01-03-magic-of-lights-santa-s-official-adventure-pack-not-an-event",
-          "title": "Magic Of Lights: Santa's Official Adventure Pack -NOT an Event Ticket",
-          "date": "2027-01-03",
-          "time": "5:00 PM",
-          "doors": null,
-          "ticketUrl": "https://www.ticketmaster.com/magic-of-lights-santas-official-adventure-wantagh-new-york-01-03-2027/event/1D006547CDB0770A",
-          "imageUrl": "https://s1.ticketm.net/dam/a/928/fb595a58-3c19-4872-874d-4863ead5e928_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.ticketmaster.com/magic-of-lights-santas-official-adventure-wantagh-new-york-01-03-2027/event/1D006547CDB0770A"
-        },
-        {
-          "id": "jonesbeach-2027-01-03-magic-of-lights-santa-s-official-present-protector-not-an-ev",
-          "title": "Magic Of Lights: Santa's Official Present Protector - NOT an Event Tix",
-          "date": "2027-01-03",
-          "time": "5:00 PM",
-          "doors": null,
-          "ticketUrl": "https://www.ticketmaster.com/magic-of-lights-santas-official-present-wantagh-new-york-01-03-2027/event/1D006547CDAB7705",
-          "imageUrl": "https://s1.ticketm.net/dam/a/a54/1feddf2d-91b2-41b5-80b7-a139716f2a54_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.ticketmaster.com/magic-of-lights-santas-official-present-wantagh-new-york-01-03-2027/event/1D006547CDAB7705"
-        },
-        {
-          "id": "jonesbeach-2027-01-03-magic-of-lights-drive-through-holiday-lights-experience",
-          "title": "Magic Of Lights: Drive-Through Holiday Lights Experience",
-          "date": "2027-01-03",
-          "time": "5:00 PM",
-          "doors": null,
-          "ticketUrl": "https://www.ticketmaster.com/magic-of-lights-drivethrough-holiday-lights-wantagh-new-york-01-03-2027/event/1D006546A78E3C92",
-          "imageUrl": "https://s1.ticketm.net/dam/a/ce5/5a55729f-f567-40cd-92b0-8d64d1209ce5_1181471_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.ticketmaster.com/magic-of-lights-drivethrough-holiday-lights-wantagh-new-york-01-03-2027/event/1D006546A78E3C92"
-        },
-        {
-          "id": "jonesbeach-2027-06-20-stick-figure-enjoy-the-ride-tour",
-          "title": "Stick Figure - Enjoy the Ride Tour",
-          "date": "2027-06-20",
-          "time": "6:30 PM",
-          "doors": null,
-          "ticketUrl": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-wantagh-new-york-06-20-2027/event/1D0064BB86463F59",
-          "imageUrl": "https://s1.ticketm.net/dam/a/22c/ccf3eb91-20cf-4b8f-bef0-52cd9a0ad22c_1268631_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-wantagh-new-york-06-20-2027/event/1D0064BB86463F59"
-        },
-        {
-          "id": "jonesbeach-2027-07-18-matchbox-twenty-30",
-          "title": "Matchbox Twenty - 30",
-          "date": "2027-07-18",
-          "time": "7:30 PM",
-          "doors": null,
-          "ticketUrl": "https://www.ticketmaster.com/matchbox-twenty-30-wantagh-new-york-07-18-2027/event/1D006546C7194DC4",
-          "imageUrl": "https://s1.ticketm.net/dam/a/dda/04ee0a18-67ae-41a0-bede-937ba1ebddda_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.ticketmaster.com/matchbox-twenty-30-wantagh-new-york-07-18-2027/event/1D006546C7194DC4"
-        },
-        {
-          "id": "jonesbeach-2027-08-27-ashanti-trey-songz",
-          "title": "Ashanti & Trey Songz",
-          "date": "2027-08-27",
-          "time": "7:30 PM",
-          "doors": null,
-          "ticketUrl": "https://www.ticketmaster.com/ashanti-trey-songz-wantagh-new-york-08-27-2027/event/1D006491EF2BA6E6",
-          "imageUrl": "https://s1.ticketm.net/dam/e/04c/d503590d-576c-4686-86ad-03bff0a7c04c_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.ticketmaster.com/ashanti-trey-songz-wantagh-new-york-08-27-2027/event/1D006491EF2BA6E6"
-        },
-        {
-          "id": "jonesbeach-2027-12-31-2027-premium-season-tickets-waitlist",
-          "title": "2027 PREMIUM SEASON TICKETS WAITLIST",
-          "date": "2027-12-31",
-          "time": "12:00 AM",
-          "doors": null,
-          "ticketUrl": "https://premium.livenation.com/venue/northwell-health-at-jones-beach-theater",
-          "imageUrl": "https://s1.ticketm.net/dam/c/060/c5c08e7a-9912-456c-a060-2758be94e060_105881_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://premium.livenation.com/venue/northwell-health-at-jones-beach-theater"
-        }
-      ],
-      "scrapedAt": "2026-11-25T16:34:04.907Z",
-      "error": null
+      "shows": [],
+      "scrapedAt": "2026-11-26T16:06:15.233Z",
+      "error": "Could not load any page for Northwell Health at Jones Beach Theater"
     },
     "thespaceatwestbury": {
       "id": "thespaceatwestbury",
@@ -951,7 +781,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-11-25T16:34:12.215Z",
+      "scrapedAt": "2026-11-26T16:06:22.561Z",
       "error": null
     }
   }

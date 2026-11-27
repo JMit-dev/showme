@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-26T16:06:24.062Z",
+  "lastUpdated": "2026-11-27T15:54:30.008Z",
   "totalShows": 55,
   "errors": 1,
   "venues": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-11-26T16:06:03.422Z",
+      "scrapedAt": "2026-11-27T15:54:08.966Z",
       "error": null
     },
     "boulton": {
@@ -742,7 +742,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-11-26T16:06:05.288Z",
+      "scrapedAt": "2026-11-27T15:54:10.943Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -755,7 +755,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-11-26T16:06:12.082Z",
+      "scrapedAt": "2026-11-27T15:54:17.906Z",
       "error": null
     },
     "jonesbeach": {
@@ -768,7 +768,7 @@
         -73.5095
       ],
       "shows": [],
-      "scrapedAt": "2026-11-26T16:06:15.233Z",
+      "scrapedAt": "2026-11-27T15:54:21.128Z",
       "error": "Could not load any page for Northwell Health at Jones Beach Theater"
     },
     "thespaceatwestbury": {
@@ -781,7 +781,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-11-26T16:06:22.561Z",
+      "scrapedAt": "2026-11-27T15:54:28.506Z",
       "error": null
     }
   }

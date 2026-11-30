@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-29T14:50:14.807Z",
-  "totalShows": 53,
+  "lastUpdated": "2026-11-30T17:56:18.966Z",
+  "totalShows": 52,
   "errors": 1,
   "venues": {
     "89north": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-11-29T14:49:50.077Z",
+      "scrapedAt": "2026-11-30T17:55:57.902Z",
       "error": null
     },
     "boulton": {
@@ -27,30 +27,17 @@
       ],
       "shows": [
         {
-          "id": "boulton-2026-11-29-events-performances",
+          "id": "boulton-2026-12-04-events-performances",
           "title": "Events & Performances",
-          "date": "2026-11-29",
+          "date": "2026-12-04",
           "time": null,
           "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/movie-vertigo",
+          "ticketUrl": "https://www.boultoncenter.org/calendar/iconic-legends-of-song",
           "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/a340debf-54a0-4b0b-95fd-3361e1dcdd36/Top+Tier+Floors+-+Blog+Images.png",
           "price": null,
           "ages": null,
           "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/movie-vertigo"
-        },
-        {
-          "id": "boulton-2026-11-29-movie-vertigo",
-          "title": "Movie: Vertigo",
-          "date": "2026-11-29",
-          "time": null,
-          "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/movie-vertigo",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1793818450569-VMHL3ZEIMZUL8CKTVVYU/one-sheet+%281%29.webp",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/movie-vertigo"
+          "sourceUrl": "https://www.boultoncenter.org/calendar/iconic-legends-of-song"
         },
         {
           "id": "boulton-2026-12-04-iconic-legends-of-song",
@@ -716,7 +703,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-11-29T14:49:54.431Z",
+      "scrapedAt": "2026-11-30T17:55:59.680Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -729,7 +716,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-11-29T14:50:02.627Z",
+      "scrapedAt": "2026-11-30T17:56:06.855Z",
       "error": null
     },
     "jonesbeach": {
@@ -742,7 +729,7 @@
         -73.5095
       ],
       "shows": [],
-      "scrapedAt": "2026-11-29T14:50:05.704Z",
+      "scrapedAt": "2026-11-30T17:56:09.970Z",
       "error": "Could not load any page for Northwell Health at Jones Beach Theater"
     },
     "thespaceatwestbury": {
@@ -755,7 +742,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-11-29T14:50:13.305Z",
+      "scrapedAt": "2026-11-30T17:56:17.464Z",
       "error": null
     }
   }

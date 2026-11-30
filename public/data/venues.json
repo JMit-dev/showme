@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23T19:34:09.290Z",
+  "lastUpdated": "2026-11-30T20:34:50.857Z",
   "total": 27,
   "venues": [
     {
@@ -250,11 +250,11 @@
         40.5895,
         -73.5095
       ],
-      "url": "https://www.northwellatjonesbeachtheater.com/",
-      "eventsUrl": "https://www.northwellatjonesbeachtheater.com/shows",
+      "url": null,
+      "eventsUrl": null,
       "facebook": "https://www.facebook.com/JonesBeachTheater",
       "instagram": "https://www.instagram.com/jonesbeachtheater",
-      "scraper": "auto",
+      "scraper": null,
       "genre": [
         "rock",
         "metal",
@@ -545,5 +545,5 @@
       "active": true
     }
   ],
-  "lastVerified": "2026-11-23T19:34:41.212Z"
+  "lastVerified": "2026-11-30T20:35:20.177Z"
 }

@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-30T17:56:18.966Z",
+  "lastUpdated": "2026-12-02T00:48:57.280Z",
   "totalShows": 52,
-  "errors": 1,
+  "errors": 0,
   "venues": {
     "89north": {
       "id": "89north",
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-11-30T17:55:57.902Z",
+      "scrapedAt": "2026-12-02T00:48:38.875Z",
       "error": null
     },
     "boulton": {
@@ -703,7 +703,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-11-30T17:55:59.680Z",
+      "scrapedAt": "2026-12-02T00:48:40.895Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -716,21 +716,8 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-11-30T17:56:06.855Z",
+      "scrapedAt": "2026-12-02T00:48:48.182Z",
       "error": null
-    },
-    "jonesbeach": {
-      "id": "jonesbeach",
-      "name": "Northwell Health at Jones Beach Theater",
-      "location": "Wantagh, NY",
-      "url": "https://www.northwellatjonesbeachtheater.com/",
-      "coords": [
-        40.5895,
-        -73.5095
-      ],
-      "shows": [],
-      "scrapedAt": "2026-11-30T17:56:09.970Z",
-      "error": "Could not load any page for Northwell Health at Jones Beach Theater"
     },
     "thespaceatwestbury": {
       "id": "thespaceatwestbury",
@@ -742,7 +729,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-11-30T17:56:17.464Z",
+      "scrapedAt": "2026-12-02T00:48:55.778Z",
       "error": null
     }
   }

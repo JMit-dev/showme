@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T00:48:57.280Z",
+  "lastUpdated": "2026-12-03T05:58:33.181Z",
   "totalShows": 52,
   "errors": 0,
   "venues": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-12-02T00:48:38.875Z",
+      "scrapedAt": "2026-12-03T05:58:14.885Z",
       "error": null
     },
     "boulton": {
@@ -384,7 +384,7 @@
           "time": null,
           "doors": null,
           "ticketUrl": "https://www.boultoncenter.org/calendar/ddxs-tribute-to-duran-duran-inxs",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1790090720762-04986EKZVRPPUZSTMC4R/ClientFile%28548686%29.jpeg",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1796234461604-FDSALPAY9BG7HDZ5FPPN/vvvvv.jpg",
           "price": null,
           "ages": null,
           "description": null,
@@ -703,7 +703,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-12-02T00:48:40.895Z",
+      "scrapedAt": "2026-12-03T05:58:16.787Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -716,7 +716,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-12-02T00:48:48.182Z",
+      "scrapedAt": "2026-12-03T05:58:24.133Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -729,7 +729,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-12-02T00:48:55.778Z",
+      "scrapedAt": "2026-12-03T05:58:31.680Z",
       "error": null
     }
   }

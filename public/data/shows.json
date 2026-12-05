@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-04T06:38:56.880Z",
-  "totalShows": 52,
+  "lastUpdated": "2026-12-05T14:58:16.579Z",
+  "totalShows": 53,
   "errors": 0,
   "venues": {
     "89north": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-12-04T06:38:39.023Z",
+      "scrapedAt": "2026-12-05T14:57:57.579Z",
       "error": null
     },
     "boulton": {
@@ -27,30 +27,17 @@
       ],
       "shows": [
         {
-          "id": "boulton-2026-12-04-events-performances",
+          "id": "boulton-2026-12-05-events-performances",
           "title": "Events & Performances",
-          "date": "2026-12-04",
+          "date": "2026-12-05",
           "time": null,
           "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/iconic-legends-of-song",
+          "ticketUrl": "https://www.boultoncenter.org/calendar/completely-unchained-the-ultimate-van-halen-tribute",
           "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/a340debf-54a0-4b0b-95fd-3361e1dcdd36/Top+Tier+Floors+-+Blog+Images.png",
           "price": null,
           "ages": null,
           "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/iconic-legends-of-song"
-        },
-        {
-          "id": "boulton-2026-12-04-iconic-legends-of-song",
-          "title": "Iconic Legends of Song",
-          "date": "2026-12-04",
-          "time": null,
-          "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/iconic-legends-of-song",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1783994264520-9T95OSNW83T4ZKPEGE5R/imgi_18_ii_edited.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/iconic-legends-of-song"
+          "sourceUrl": "https://www.boultoncenter.org/calendar/completely-unchained-the-ultimate-van-halen-tribute"
         },
         {
           "id": "boulton-2026-12-05-completely-unchained-the-ultimate-van-halen-tribute",
@@ -534,6 +521,19 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/jimmy-webb"
         },
         {
+          "id": "boulton-2027-03-31-live-dead-brothers-an-all-star-celebration-of-grateful-dead-",
+          "title": "Live Dead & Brothers: An All-Star Celebration of Grateful Dead & Allman Brothers",
+          "date": "2027-03-31",
+          "time": null,
+          "doors": null,
+          "ticketUrl": "https://www.boultoncenter.org/calendar/live-dead-and-brothers-perform-the-music-of-grateful-dead-and-allman-bros",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1795881126797-KWGHZ2LSW8DAL6G7BJQL/LDB_logo_names_LD2.jpg",
+          "price": null,
+          "ages": null,
+          "description": null,
+          "sourceUrl": "https://www.boultoncenter.org/calendar/live-dead-and-brothers-perform-the-music-of-grateful-dead-and-allman-bros"
+        },
+        {
           "id": "boulton-2027-04-03-tommy-castro-and-the-painkillers",
           "title": "Tommy Castro and The Painkillers",
           "date": "2027-04-03",
@@ -558,19 +558,6 @@
           "ages": null,
           "description": null,
           "sourceUrl": "https://www.boultoncenter.org/calendar/livingston-taylor"
-        },
-        {
-          "id": "boulton-2027-04-10-sir-paul-tribute",
-          "title": "Sir Paul Tribute",
-          "date": "2027-04-10",
-          "time": null,
-          "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/sir-paul-tribute",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1790233887407-KYWXHUHK8UMR82NGRDKU/ClientFile%28571029%29.png",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/sir-paul-tribute"
         },
         {
           "id": "boulton-2027-04-16-the-furious-bongos-tribute-to-frank-zappa",
@@ -651,6 +638,19 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/the-music-of-the-beach-boys"
         },
         {
+          "id": "boulton-2027-05-14-comedian-bobby-collins",
+          "title": "Comedian Bobby Collins",
+          "date": "2027-05-14",
+          "time": null,
+          "doors": null,
+          "ticketUrl": "https://www.boultoncenter.org/calendar/bobby-collins",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1795192893319-PW6YSKVF4CIA15IY23DE/bc.png",
+          "price": null,
+          "ages": null,
+          "description": null,
+          "sourceUrl": "https://www.boultoncenter.org/calendar/bobby-collins"
+        },
+        {
           "id": "boulton-2027-05-15-four-way-street",
           "title": "Four Way Street",
           "date": "2027-05-15",
@@ -690,6 +690,19 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/absolute-adele-jennifer-cella"
         },
         {
+          "id": "boulton-2027-06-18-sir-paul-tribute",
+          "title": "Sir Paul Tribute",
+          "date": "2027-06-18",
+          "time": null,
+          "doors": null,
+          "ticketUrl": "https://www.boultoncenter.org/calendar/sir-paul-tribute",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1796412621241-50PXSC2AYQ09ZRC9F3W0/ClientFile%28571029%29.webp",
+          "price": null,
+          "ages": null,
+          "description": null,
+          "sourceUrl": "https://www.boultoncenter.org/calendar/sir-paul-tribute"
+        },
+        {
           "id": "boulton-2027-06-19-awaken-the-music-of-yes",
           "title": "Awaken - the Music of YES",
           "date": "2027-06-19",
@@ -703,7 +716,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-12-04T06:38:40.821Z",
+      "scrapedAt": "2026-12-05T14:57:59.626Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -716,7 +729,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-12-04T06:38:47.861Z",
+      "scrapedAt": "2026-12-05T14:58:06.907Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -729,7 +742,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-12-04T06:38:55.379Z",
+      "scrapedAt": "2026-12-05T14:58:15.077Z",
       "error": null
     }
   }

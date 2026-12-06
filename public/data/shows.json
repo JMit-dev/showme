@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05T14:58:16.579Z",
-  "totalShows": 53,
+  "lastUpdated": "2026-12-06T14:57:27.515Z",
+  "totalShows": 51,
   "errors": 0,
   "venues": {
     "89north": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-12-05T14:57:57.579Z",
+      "scrapedAt": "2026-12-06T14:57:09.293Z",
       "error": null
     },
     "boulton": {
@@ -26,32 +26,6 @@
         -73.2449
       ],
       "shows": [
-        {
-          "id": "boulton-2026-12-05-events-performances",
-          "title": "Events & Performances",
-          "date": "2026-12-05",
-          "time": null,
-          "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/completely-unchained-the-ultimate-van-halen-tribute",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/a340debf-54a0-4b0b-95fd-3361e1dcdd36/Top+Tier+Floors+-+Blog+Images.png",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/completely-unchained-the-ultimate-van-halen-tribute"
-        },
-        {
-          "id": "boulton-2026-12-05-completely-unchained-the-ultimate-van-halen-tribute",
-          "title": "Completely Unchained: The Ultimate Van Halen Tribute",
-          "date": "2026-12-05",
-          "time": null,
-          "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/completely-unchained-the-ultimate-van-halen-tribute",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1783994698237-QBWEJFS5HPIJ2BT8CFRQ/imgi_18_9d65f1_0e2fc54e4e15448d887120f25f1dbf12%7Emv2.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/completely-unchained-the-ultimate-van-halen-tribute"
-        },
         {
           "id": "boulton-2026-12-06-movie-citizen-kane",
           "title": "Movie: Citizen Kane",
@@ -716,7 +690,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-12-05T14:57:59.626Z",
+      "scrapedAt": "2026-12-06T14:57:11.190Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -729,7 +703,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-12-05T14:58:06.907Z",
+      "scrapedAt": "2026-12-06T14:57:18.076Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -742,7 +716,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-12-05T14:58:15.077Z",
+      "scrapedAt": "2026-12-06T14:57:26.014Z",
       "error": null
     }
   }

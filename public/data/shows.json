@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T14:57:27.515Z",
+  "lastUpdated": "2026-12-07T18:00:00.640Z",
   "totalShows": 51,
   "errors": 0,
   "venues": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-12-06T14:57:09.293Z",
+      "scrapedAt": "2026-12-07T17:59:41.949Z",
       "error": null
     },
     "boulton": {
@@ -27,17 +27,17 @@
       ],
       "shows": [
         {
-          "id": "boulton-2026-12-06-movie-citizen-kane",
-          "title": "Movie: Citizen Kane",
-          "date": "2026-12-06",
+          "id": "boulton-2026-12-11-events-performances",
+          "title": "Events & Performances",
+          "date": "2026-12-11",
           "time": null,
           "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/movie-citizen-kane",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1793811520856-66X1L08FXQVD3RIO7POJ/ClientFile%28639684%29.jpeg",
+          "ticketUrl": "https://www.boultoncenter.org/calendar/the-fast-lane-the-ultimate-tribute-to-the-eagles",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/a340debf-54a0-4b0b-95fd-3361e1dcdd36/Top+Tier+Floors+-+Blog+Images.png",
           "price": null,
           "ages": null,
           "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/movie-citizen-kane"
+          "sourceUrl": "https://www.boultoncenter.org/calendar/the-fast-lane-the-ultimate-tribute-to-the-eagles"
         },
         {
           "id": "boulton-2026-12-11-the-fast-lane-the-ultimate-tribute-to-the-eagles",
@@ -690,7 +690,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-12-06T14:57:11.190Z",
+      "scrapedAt": "2026-12-07T17:59:43.876Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -703,7 +703,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-12-06T14:57:18.076Z",
+      "scrapedAt": "2026-12-07T17:59:51.071Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -716,7 +716,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-12-06T14:57:26.014Z",
+      "scrapedAt": "2026-12-07T17:59:59.138Z",
       "error": null
     }
   }

@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-12T21:22:15.864Z",
-  "totalShows": 50,
+  "lastUpdated": "2026-12-13T20:41:23.009Z",
+  "totalShows": 49,
   "errors": 0,
   "venues": {
     "89north": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-12-12T21:21:55.221Z",
+      "scrapedAt": "2026-12-13T20:41:05.520Z",
       "error": null
     },
     "boulton": {
@@ -27,30 +27,17 @@
       ],
       "shows": [
         {
-          "id": "boulton-2026-12-12-events-performances",
+          "id": "boulton-2026-12-13-events-performances",
           "title": "Events & Performances",
-          "date": "2026-12-12",
+          "date": "2026-12-13",
           "time": null,
           "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/fleetwood-macked-the-ultimate-tribute-to-fleetwood-mac",
+          "ticketUrl": "https://www.boultoncenter.org/calendar/lumiere-ballets-the-nutcracker",
           "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/a340debf-54a0-4b0b-95fd-3361e1dcdd36/Top+Tier+Floors+-+Blog+Images.png",
           "price": null,
           "ages": null,
           "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/fleetwood-macked-the-ultimate-tribute-to-fleetwood-mac"
-        },
-        {
-          "id": "boulton-2026-12-12-fleetwood-macked-the-ultimate-tribute-to-fleetwood-mac",
-          "title": "Fleetwood Macked: The Ultimate Tribute to Fleetwood Mac",
-          "date": "2026-12-12",
-          "time": null,
-          "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/fleetwood-macked-the-ultimate-tribute-to-fleetwood-mac",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1784039440993-JMIK7ETJWZTQTLWCSYWH/imgi_18_07ca6851-755d-49e0-98c1-27e61f276a4b+%281%29.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/fleetwood-macked-the-ultimate-tribute-to-fleetwood-mac"
+          "sourceUrl": "https://www.boultoncenter.org/calendar/lumiere-ballets-the-nutcracker"
         },
         {
           "id": "boulton-2026-12-13-lumiere-ballet-s-the-nutcracker",
@@ -677,7 +664,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-12-12T21:21:57.167Z",
+      "scrapedAt": "2026-12-13T20:41:07.415Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -690,7 +677,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-12-12T21:22:06.242Z",
+      "scrapedAt": "2026-12-13T20:41:14.204Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -703,7 +690,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-12-12T21:22:14.363Z",
+      "scrapedAt": "2026-12-13T20:41:21.507Z",
       "error": null
     }
   }

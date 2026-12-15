@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T20:41:23.009Z",
+  "lastUpdated": "2026-12-15T00:01:55.627Z",
   "totalShows": 49,
   "errors": 0,
   "venues": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-12-13T20:41:05.520Z",
+      "scrapedAt": "2026-12-15T00:01:34.276Z",
       "error": null
     },
     "boulton": {
@@ -27,30 +27,17 @@
       ],
       "shows": [
         {
-          "id": "boulton-2026-12-13-events-performances",
+          "id": "boulton-2026-12-18-events-performances",
           "title": "Events & Performances",
-          "date": "2026-12-13",
+          "date": "2026-12-18",
           "time": null,
           "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/lumiere-ballets-the-nutcracker",
+          "ticketUrl": "https://www.boultoncenter.org/calendar/the-interplay-jazz-orchestra-big-band-holiday-concert",
           "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/a340debf-54a0-4b0b-95fd-3361e1dcdd36/Top+Tier+Floors+-+Blog+Images.png",
           "price": null,
           "ages": null,
           "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/lumiere-ballets-the-nutcracker"
-        },
-        {
-          "id": "boulton-2026-12-13-lumiere-ballet-s-the-nutcracker",
-          "title": "Lumiere Ballet's The Nutcracker",
-          "date": "2026-12-13",
-          "time": null,
-          "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/lumiere-ballets-the-nutcracker",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1790087013498-VX6NWDBOQ3W7RC0MKL7R/ClientFile%28630043%29.jpeg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/lumiere-ballets-the-nutcracker"
+          "sourceUrl": "https://www.boultoncenter.org/calendar/the-interplay-jazz-orchestra-big-band-holiday-concert"
         },
         {
           "id": "boulton-2026-12-18-the-interplay-jazz-orchestra-big-band-holiday-concert",
@@ -157,8 +144,8 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/popa-chubby-jack-licitra"
         },
         {
-          "id": "boulton-2027-01-08-steve-forbert",
-          "title": "Steve Forbert",
+          "id": "boulton-2027-01-08-steve-forbert-the-new-renditions",
+          "title": "Steve Forbert & The New Renditions",
           "date": "2027-01-08",
           "time": null,
           "doors": null,
@@ -534,6 +521,19 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/jethro-tulls-martin-barre-the-2027-plugged-in-ready-tour"
         },
         {
+          "id": "boulton-2027-04-23-john-sebastian-jimmy-vivino",
+          "title": "John Sebastian & Jimmy Vivino",
+          "date": "2027-04-23",
+          "time": null,
+          "doors": null,
+          "ticketUrl": "https://www.boultoncenter.org/calendar/john-sebastian-jimmy-vivino",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1797279167115-GA70AF7434UAOB4TRJHG/nnn.jpg",
+          "price": null,
+          "ages": null,
+          "description": null,
+          "sourceUrl": "https://www.boultoncenter.org/calendar/john-sebastian-jimmy-vivino"
+        },
+        {
           "id": "boulton-2027-04-30-the-the-band-band-tribute-to-the-band",
           "title": "The THE BAND Band - Tribute to THE BAND",
           "date": "2027-04-30",
@@ -664,7 +664,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-12-13T20:41:07.415Z",
+      "scrapedAt": "2026-12-15T00:01:36.379Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -677,7 +677,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-12-13T20:41:14.204Z",
+      "scrapedAt": "2026-12-15T00:01:46.457Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -690,7 +690,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-12-13T20:41:21.507Z",
+      "scrapedAt": "2026-12-15T00:01:54.126Z",
       "error": null
     }
   }

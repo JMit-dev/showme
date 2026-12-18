@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T12:09:49.728Z",
+  "lastUpdated": "2026-12-18T11:49:36.113Z",
   "totalShows": 49,
   "errors": 0,
   "venues": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-12-17T12:09:32.326Z",
+      "scrapedAt": "2026-12-18T11:49:18.807Z",
       "error": null
     },
     "boulton": {
@@ -664,7 +664,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-12-17T12:09:34.252Z",
+      "scrapedAt": "2026-12-18T11:49:20.707Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -677,7 +677,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-12-17T12:09:41.001Z",
+      "scrapedAt": "2026-12-18T11:49:27.636Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -690,7 +690,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-12-17T12:09:48.226Z",
+      "scrapedAt": "2026-12-18T11:49:34.611Z",
       "error": null
     }
   }

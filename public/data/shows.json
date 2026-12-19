@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-18T11:49:36.113Z",
-  "totalShows": 49,
+  "lastUpdated": "2026-12-19T11:17:17.518Z",
+  "totalShows": 48,
   "errors": 0,
   "venues": {
     "89north": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-12-18T11:49:18.807Z",
+      "scrapedAt": "2026-12-19T11:16:59.614Z",
       "error": null
     },
     "boulton": {
@@ -27,30 +27,17 @@
       ],
       "shows": [
         {
-          "id": "boulton-2026-12-18-events-performances",
+          "id": "boulton-2026-12-19-events-performances",
           "title": "Events & Performances",
-          "date": "2026-12-18",
+          "date": "2026-12-19",
           "time": null,
           "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/the-interplay-jazz-orchestra-big-band-holiday-concert",
+          "ticketUrl": "https://www.boultoncenter.org/calendar/eileen-ivers-joyful-christmas",
           "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/a340debf-54a0-4b0b-95fd-3361e1dcdd36/Top+Tier+Floors+-+Blog+Images.png",
           "price": null,
           "ages": null,
           "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/the-interplay-jazz-orchestra-big-band-holiday-concert"
-        },
-        {
-          "id": "boulton-2026-12-18-the-interplay-jazz-orchestra-big-band-holiday-concert",
-          "title": "The Interplay Jazz Orchestra Big Band Holiday Concert",
-          "date": "2026-12-18",
-          "time": null,
-          "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/the-interplay-jazz-orchestra-big-band-holiday-concert",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1791209890305-UKMRGH6JLHRG5H0DJTZ8/Interplay+Boulton+Poster+2026+%281%29.jpg",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/the-interplay-jazz-orchestra-big-band-holiday-concert"
+          "sourceUrl": "https://www.boultoncenter.org/calendar/eileen-ivers-joyful-christmas"
         },
         {
           "id": "boulton-2026-12-19-eileen-ivers-joyful-christmas",
@@ -664,7 +651,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-12-18T11:49:20.707Z",
+      "scrapedAt": "2026-12-19T11:17:01.419Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -677,7 +664,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-12-18T11:49:27.636Z",
+      "scrapedAt": "2026-12-19T11:17:08.112Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -690,7 +677,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-12-18T11:49:34.611Z",
+      "scrapedAt": "2026-12-19T11:17:16.016Z",
       "error": null
     }
   }

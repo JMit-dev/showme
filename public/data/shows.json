@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T11:26:30.499Z",
-  "totalShows": 47,
+  "lastUpdated": "2026-12-21T13:55:00.075Z",
+  "totalShows": 46,
   "errors": 0,
   "venues": {
     "89north": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-12-20T11:26:12.161Z",
+      "scrapedAt": "2026-12-21T13:54:40.586Z",
       "error": null
     },
     "boulton": {
@@ -27,30 +27,17 @@
       ],
       "shows": [
         {
-          "id": "boulton-2026-12-20-events-performances",
+          "id": "boulton-2026-12-23-events-performances",
           "title": "Events & Performances",
-          "date": "2026-12-20",
+          "date": "2026-12-23",
           "time": null,
           "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/movie-white-christmas-sing-a-long",
+          "ticketUrl": "https://www.boultoncenter.org/calendar/movie-national-lampoons-christmas-vacation",
           "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/a340debf-54a0-4b0b-95fd-3361e1dcdd36/Top+Tier+Floors+-+Blog+Images.png",
           "price": null,
           "ages": null,
           "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/movie-white-christmas-sing-a-long"
-        },
-        {
-          "id": "boulton-2026-12-20-movie-white-christmas-sing-a-long",
-          "title": "Movie: White Christmas Sing-a-long",
-          "date": "2026-12-20",
-          "time": null,
-          "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/movie-white-christmas-sing-a-long",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1793818590246-0RT22HZMW60ANONUKQ1S/one-sheet+%282%29.webp",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/movie-white-christmas-sing-a-long"
+          "sourceUrl": "https://www.boultoncenter.org/calendar/movie-national-lampoons-christmas-vacation"
         },
         {
           "id": "boulton-2026-12-23-movie-national-lampoon-s-christmas-vacation",
@@ -638,7 +625,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-12-20T11:26:14.043Z",
+      "scrapedAt": "2026-12-21T13:54:42.412Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -651,7 +638,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-12-20T11:26:21.270Z",
+      "scrapedAt": "2026-12-21T13:54:50.826Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -664,7 +651,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-12-20T11:26:28.997Z",
+      "scrapedAt": "2026-12-21T13:54:58.574Z",
       "error": null
     }
   }

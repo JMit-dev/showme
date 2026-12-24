@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-23T12:56:16.605Z",
-  "totalShows": 47,
+  "lastUpdated": "2026-12-24T13:00:23.570Z",
+  "totalShows": 46,
   "errors": 0,
   "venues": {
     "89north": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-12-23T12:55:57.766Z",
+      "scrapedAt": "2026-12-24T13:00:05.793Z",
       "error": null
     },
     "boulton": {
@@ -27,30 +27,17 @@
       ],
       "shows": [
         {
-          "id": "boulton-2026-12-23-events-performances",
+          "id": "boulton-2026-12-26-events-performances",
           "title": "Events & Performances",
-          "date": "2026-12-23",
+          "date": "2026-12-26",
           "time": null,
           "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/movie-national-lampoons-christmas-vacation",
+          "ticketUrl": "https://www.boultoncenter.org/calendar/one-hit-wonderers",
           "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/a340debf-54a0-4b0b-95fd-3361e1dcdd36/Top+Tier+Floors+-+Blog+Images.png",
           "price": null,
           "ages": null,
           "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/movie-national-lampoons-christmas-vacation"
-        },
-        {
-          "id": "boulton-2026-12-23-movie-national-lampoon-s-christmas-vacation",
-          "title": "Movie: National Lampoon's Christmas Vacation",
-          "date": "2026-12-23",
-          "time": null,
-          "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/movie-national-lampoons-christmas-vacation",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1793818663960-3C6NMUSFYF5WTKJZCEN9/one-sheet+%283%29.webp",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/movie-national-lampoons-christmas-vacation"
+          "sourceUrl": "https://www.boultoncenter.org/calendar/one-hit-wonderers"
         },
         {
           "id": "boulton-2026-12-26-one-hit-wonderers",
@@ -638,7 +625,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
         }
       ],
-      "scrapedAt": "2026-12-23T12:55:59.757Z",
+      "scrapedAt": "2026-12-24T13:00:07.723Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -651,7 +638,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-12-23T12:56:07.817Z",
+      "scrapedAt": "2026-12-24T13:00:14.836Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -664,7 +651,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-12-23T12:56:15.104Z",
+      "scrapedAt": "2026-12-24T13:00:22.068Z",
       "error": null
     }
   }

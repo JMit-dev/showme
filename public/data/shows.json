@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T12:12:19.746Z",
-  "totalShows": 46,
+  "lastUpdated": "2026-12-27T12:26:00.814Z",
+  "totalShows": 45,
   "errors": 0,
   "venues": {
     "89north": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-12-26T12:12:00.952Z",
+      "scrapedAt": "2026-12-27T12:25:40.445Z",
       "error": null
     },
     "boulton": {
@@ -26,32 +26,6 @@
         -73.2449
       ],
       "shows": [
-        {
-          "id": "boulton-2026-12-26-events-performances",
-          "title": "Events & Performances",
-          "date": "2026-12-26",
-          "time": null,
-          "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/one-hit-wonderers",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/a340debf-54a0-4b0b-95fd-3361e1dcdd36/Top+Tier+Floors+-+Blog+Images.png",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/one-hit-wonderers"
-        },
-        {
-          "id": "boulton-2026-12-26-one-hit-wonderers",
-          "title": "One Hit Wonderers",
-          "date": "2026-12-26",
-          "time": null,
-          "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/one-hit-wonderers",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1784040565363-JJFZBN2O3BP18VNOPEN5/imgi_18_ClientFile%28540585%29.png",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/one-hit-wonderers"
-        },
         {
           "id": "boulton-2026-12-27-movie-a-christmas-story",
           "title": "Movie: A Christmas Story",
@@ -623,9 +597,22 @@
           "ages": null,
           "description": null,
           "sourceUrl": "https://www.boultoncenter.org/calendar/awaken-music-of-yes"
+        },
+        {
+          "id": "boulton-2027-08-28-the-doobie-others-a-tribute-to-the-doobie-brothers",
+          "title": "the doobie others - a tribute to the doobie brothers",
+          "date": "2027-08-28",
+          "time": null,
+          "doors": null,
+          "ticketUrl": "https://www.boultoncenter.org/calendar/the-doobie-others-tribute-to-the-doobie-brothers",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1798124097617-6EJ880LNHREWAMUN50AS/kkk.jpg",
+          "price": null,
+          "ages": null,
+          "description": null,
+          "sourceUrl": "https://www.boultoncenter.org/calendar/the-doobie-others-tribute-to-the-doobie-brothers"
         }
       ],
-      "scrapedAt": "2026-12-26T12:12:02.913Z",
+      "scrapedAt": "2026-12-27T12:25:42.323Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -638,7 +625,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-12-26T12:12:10.153Z",
+      "scrapedAt": "2026-12-27T12:25:51.804Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -651,7 +638,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-12-26T12:12:18.244Z",
+      "scrapedAt": "2026-12-27T12:25:59.312Z",
       "error": null
     }
   }

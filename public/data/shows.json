@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T12:26:00.814Z",
+  "lastUpdated": "2026-12-28T15:15:03.336Z",
   "totalShows": 45,
   "errors": 0,
   "venues": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-12-27T12:25:40.445Z",
+      "scrapedAt": "2026-12-28T15:14:44.436Z",
       "error": null
     },
     "boulton": {
@@ -27,17 +27,17 @@
       ],
       "shows": [
         {
-          "id": "boulton-2026-12-27-movie-a-christmas-story",
-          "title": "Movie: A Christmas Story",
-          "date": "2026-12-27",
+          "id": "boulton-2026-12-31-events-performances",
+          "title": "Events & Performances",
+          "date": "2026-12-31",
           "time": null,
           "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/movie-a-christmas-story",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1793811701992-7PCWQKE6FXH89QNQKULV/ClientFile%28639687%29.jpeg",
+          "ticketUrl": "https://www.boultoncenter.org/calendar/new-years-eve-comedy-extravaganza",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/a340debf-54a0-4b0b-95fd-3361e1dcdd36/Top+Tier+Floors+-+Blog+Images.png",
           "price": null,
           "ages": null,
           "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/movie-a-christmas-story"
+          "sourceUrl": "https://www.boultoncenter.org/calendar/new-years-eve-comedy-extravaganza"
         },
         {
           "id": "boulton-2026-12-31-new-year-s-eve-comedy-extravaganza",
@@ -612,7 +612,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/the-doobie-others-tribute-to-the-doobie-brothers"
         }
       ],
-      "scrapedAt": "2026-12-27T12:25:42.323Z",
+      "scrapedAt": "2026-12-28T15:14:46.451Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -625,7 +625,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-12-27T12:25:51.804Z",
+      "scrapedAt": "2026-12-28T15:14:54.211Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -638,7 +638,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-12-27T12:25:59.312Z",
+      "scrapedAt": "2026-12-28T15:15:01.834Z",
       "error": null
     }
   }

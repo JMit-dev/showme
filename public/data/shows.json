@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T13:43:41.559Z",
-  "totalShows": 45,
+  "lastUpdated": "2027-01-01T14:16:24.932Z",
+  "totalShows": 44,
   "errors": 0,
   "venues": {
     "89north": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2026-12-31T13:43:22.768Z",
+      "scrapedAt": "2027-01-01T14:16:07.284Z",
       "error": null
     },
     "boulton": {
@@ -27,30 +27,17 @@
       ],
       "shows": [
         {
-          "id": "boulton-2026-12-31-events-performances",
+          "id": "boulton-2027-01-02-events-performances",
           "title": "Events & Performances",
-          "date": "2026-12-31",
+          "date": "2027-01-02",
           "time": null,
           "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/new-years-eve-comedy-extravaganza",
+          "ticketUrl": "https://www.boultoncenter.org/calendar/popa-chubby-jack-licitra",
           "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/a340debf-54a0-4b0b-95fd-3361e1dcdd36/Top+Tier+Floors+-+Blog+Images.png",
           "price": null,
           "ages": null,
           "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/new-years-eve-comedy-extravaganza"
-        },
-        {
-          "id": "boulton-2026-12-31-new-year-s-eve-comedy-extravaganza",
-          "title": "New Year's Eve Comedy Extravaganza!",
-          "date": "2026-12-31",
-          "time": null,
-          "doors": null,
-          "ticketUrl": "https://www.boultoncenter.org/calendar/new-years-eve-comedy-extravaganza",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6a4288bd2ff57a5bc6d0d83a/1790087589354-SBEI15AQ9OEI9GQICMCF/ClientFile%28628400%29.png",
-          "price": null,
-          "ages": null,
-          "description": null,
-          "sourceUrl": "https://www.boultoncenter.org/calendar/new-years-eve-comedy-extravaganza"
+          "sourceUrl": "https://www.boultoncenter.org/calendar/popa-chubby-jack-licitra"
         },
         {
           "id": "boulton-2027-01-02-popa-chubby-jack-licitra",
@@ -612,7 +599,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/the-doobie-others-tribute-to-the-doobie-brothers"
         }
       ],
-      "scrapedAt": "2026-12-31T13:43:24.650Z",
+      "scrapedAt": "2027-01-01T14:16:09.156Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -625,7 +612,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2026-12-31T13:43:32.385Z",
+      "scrapedAt": "2027-01-01T14:16:16.114Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -638,7 +625,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2026-12-31T13:43:40.058Z",
+      "scrapedAt": "2027-01-01T14:16:23.432Z",
       "error": null
     }
   }

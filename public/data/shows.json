@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T14:16:24.932Z",
+  "lastUpdated": "2027-01-02T12:51:39.125Z",
   "totalShows": 44,
   "errors": 0,
   "venues": {
@@ -13,7 +13,7 @@
         -73.0163
       ],
       "shows": [],
-      "scrapedAt": "2027-01-01T14:16:07.284Z",
+      "scrapedAt": "2027-01-02T12:51:22.110Z",
       "error": null
     },
     "boulton": {
@@ -599,7 +599,7 @@
           "sourceUrl": "https://www.boultoncenter.org/calendar/the-doobie-others-tribute-to-the-doobie-brothers"
         }
       ],
-      "scrapedAt": "2027-01-01T14:16:09.156Z",
+      "scrapedAt": "2027-01-02T12:51:23.839Z",
       "error": null
     },
     "nassaucoliseum": {
@@ -612,7 +612,7 @@
         -73.5932
       ],
       "shows": [],
-      "scrapedAt": "2027-01-01T14:16:16.114Z",
+      "scrapedAt": "2027-01-02T12:51:30.555Z",
       "error": null
     },
     "thespaceatwestbury": {
@@ -625,7 +625,7 @@
         -73.5766
       ],
       "shows": [],
-      "scrapedAt": "2027-01-01T14:16:23.432Z",
+      "scrapedAt": "2027-01-02T12:51:37.623Z",
       "error": null
     }
   }
